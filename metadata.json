@@ -1,0 +1,6 @@
+{
+  "name": "Noor & Crown — Wedding AI Video Prompt Studio",
+  "description": "50 copyright-free cinematic AI wedding video prompts (20 Signature Upgraded + 10 Muslim + 10 Royal + 10 NRI International) with live customer data customizer, prompt-output video preview, and downloadable PDF manual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
